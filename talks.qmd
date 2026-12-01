@@ -1,0 +1,61 @@
+---
+title: "Talks & Conferences"
+toc: true
+toc-title: "On this page"
+listing:
+  - id: invited
+    contents: data/talks.yml
+    template: _templates/talks.ejs
+    include:
+      kind: Invited
+  - id: abstract
+    contents: data/talks.yml
+    template: _templates/talks.ejs
+    include:
+      kind: Abstract
+  - id: posters
+    contents: data/talks.yml
+    template: _templates/talks.ejs
+    include:
+      kind: Poster
+  - id: chaired
+    contents: data/talks.yml
+    template: _templates/talks.ejs
+    include:
+      kind: Chair
+  - id: attended
+    contents: data/talks.yml
+    template: _templates/talks.ejs
+    include:
+      kind: Attended
+---
+
+::: {.intro}
+Ordered from the most recent.
+:::
+
+## Invited talks and seminars
+
+::: {#invited}
+:::
+
+## Contributed talks
+
+::: {#abstract}
+:::
+
+## Posters
+
+::: {#posters}
+:::
+
+## Organised and chaired sessions
+
+::: {#chaired}
+:::
+
+## Conferences attended only
+
+::: {#attended}
+:::
+

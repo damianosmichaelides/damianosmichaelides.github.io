@@ -1,0 +1,50 @@
+---
+title: "Publications"
+toc: true
+toc-title: "On this page"
+listing:
+  - id: journal
+    contents: data/publications.yml
+    template: _templates/publications.ejs
+    include:
+      type: journal
+  - id: preprint
+    contents: data/publications.yml
+    template: _templates/publications.ejs
+    include:
+      type: preprint
+  - id: working
+    contents: data/publications.yml
+    template: _templates/publications.ejs
+    include:
+      type: working
+  - id: thesis
+    contents: data/publications.yml
+    template: _templates/publications.ejs
+    include:
+      type: thesis
+---
+
+::: {.intro}
+The most up-to-date list is on [Google Scholar](https://scholar.google.com/citations?user=nWb967oAAAAJ&hl=en).
+:::
+
+## Peer-reviewed articles
+
+::: {#journal}
+:::
+
+## Preprints
+
+::: {#preprint}
+:::
+
+## Working papers
+
+::: {#working}
+:::
+
+## Thesis
+
+::: {#thesis}
+:::

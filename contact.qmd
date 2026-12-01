@@ -1,0 +1,24 @@
+---
+title: "Contact"
+---
+
+::: {.contact}
+::: {.lead-text}
+I'm always open to new collaborations, tricky datasets, and interest statistical questions. 
+
+Whether it's a research idea, a consulting project, a grant proposal or just a chat about statistics over a cup of coffee, get in touch!
+
+:::
+
+::: {}
+- [Personal]{.label} [damianosmichaelides@gmail.com](mailto:damianosmichaelides@gmail.com)<br>[dmstats@outlook.com](mailto:dmstats@outlook.com)
+- [The Cyprus Institute of Neurology and Genetics]{.label} [damianosm@cing.ac.cy](mailto:damianosm@cing.ac.cy)
+- [University of Cyprus]{.label} [michaelides.damianos@ucy.ac.cy](mailto:michaelides.damianos@ucy.ac.cy)
+- [University of Southampton]{.label} [dm3g15@soton.ac.uk](mailto:dm3g15@soton.ac.uk)
+
+- [LinkedIn]{.label} [linkedin.com/damianosmichaelides](https://www.linkedin.com/in/damianos-michaelides-384a60135/)
+- [Google Scholar]{.label} [Damianos Michaelides](https://scholar.google.com/citations?user=nWb967oAAAAJ&hl=en)
+- [ORCID]{.label} [0009-0009-5463-8433](https://orcid.org/0009-0009-5463-8433)
+<!-- - [Location]{.label} Nicosia, Cyprus -->
+:::
+:::

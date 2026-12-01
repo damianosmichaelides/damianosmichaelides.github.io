@@ -1,0 +1,59 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - files/
+    - images/
+
+website:
+  title: "Damianos Michaelides"
+  description: "Statistician: research, data analysis, statistical consulting and teaching."
+  site-url: "https://damianosmichaelides.github.io"
+  favicon: images/favicon.svg
+  page-navigation: false
+  open-graph: true
+  navbar:
+    title: "Damianos Michaelides"
+    collapse-below: lg
+    right:
+      - text: About
+        href: index.qmd#about
+      - text: Portfolio
+        href: portfolio.qmd
+      - text: Publications
+        href: publications.qmd
+      - text: Software
+        href: software.qmd
+      - text: Teaching
+        href: teaching.qmd
+      - text: Talks & Conferences
+        href: talks.qmd
+      - text: CV
+        href: cv.qmd
+      - text: Contact
+        href: contact.qmd
+  page-footer:
+    center: |
+      <div class="footer-icons">
+        <a href="https://scholar.google.com/citations?user=nWb967oAAAAJ&hl=en" target="_blank" aria-label="Google Scholar" title="Google Scholar">
+          <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path fill="currentColor" d="M12 2 1 9.2l3.6 2.3V17h1.8v-4.3L12 16.4l11-7.2L12 2Zm0 16.2c-2.6 0-4.9-1.3-6.3-3.3v2.6C7.3 19.6 9.5 21 12 21s4.7-1.4 6.3-3.5v-2.6c-1.4 2-3.7 3.3-6.3 3.3Z"/></svg>
+        </a>
+        <a href="https://linkedin.com/in/damianos-michaelides-384a60135/" target="_blank" aria-label="LinkedIn" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
+        <a href="https://orcid.org/0009-0009-5463-8433" target="_blank" aria-label="ORCID" title="ORCID">
+          <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="currentColor"/><text x="12" y="16.2" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" fill="#fff">iD</text></svg>
+        </a>
+      </div>
+
+format:
+  html:
+    theme:
+      light: [flatly, styles/light.scss]
+    css: styles/site.css
+    toc: false
+    smooth-scroll: true
+    link-external-newwindow: true
+    include-in-header:
+      text: |
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@300;400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">

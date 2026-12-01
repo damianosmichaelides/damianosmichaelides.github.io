@@ -1,0 +1,22 @@
+---
+title: "Drawing the structure of an experiment"
+subtitle: "With Simon Bate and Marion Chatfield, 2023–now"
+---
+
+Once a design has blocks, nested units or repeated measurements on the same subjects, the right analysis depends on how the factors relate to each other. Which are nested, which are crossed, and which effects have to be tested against which error term. Getting this wrong is common, and it's hard to spot from a spreadsheet.
+
+A Hasse diagram draws the structure out. Each node is a factor or interaction, lines show which terms sit inside which, and the numbers give levels and degrees of freedom. With Simon Bate and Marion Chatfield I wrote **hassediagrams**, an R package that produces them directly from the design.
+
+::: {.plain}
+![The layout structure of a three-period crossover trial (the `dental` example in the package). Patients are nested within sequences, and the numbers in brackets are levels and degrees of freedom.](../images/hasse-dental.png){fig-alt="Hasse diagram of a crossover design"}
+:::
+
+```r
+library(hassediagrams)
+hasselayout(design = dental, facs_id = c(0, 1, 0, 0, 0))
+```
+
+## Papers and code
+
+- [hassediagrams on CRAN](https://cran.r-project.org/package=hassediagrams), and the paper [arXiv:2507.05949](https://arxiv.org/abs/2507.05949), under review at *The R Journal*.
+- Simon and I then used the same tools to classify designs where subjects are measured repeatedly: [arXiv:2607.23818](https://arxiv.org/abs/2607.23818).

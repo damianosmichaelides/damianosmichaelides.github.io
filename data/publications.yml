@@ -1,0 +1,66 @@
+# Add a new paper by copying a block. `type`: journal | preprint | thesis | working
+# Your name is bolded automatically. Links are optional (doi, arxiv, pdf, code, cran).
+
+- title: "Optimal design of dynamic experiments for scalar-on-function linear models with application to a biopharmaceutical study"
+  authors: "D. Michaelides, M. Adamou, D. C. Woods, A. M. Overstall"
+  venue: "Biometrics 82(1), ujaf169"
+  year: 2026
+  type: journal
+  doi: "10.1093/biomtc/ujaf169"
+
+- title: "Comparison between alpelisib plus endocrine therapy and everolimus plus endocrine therapy after CDK4/6 inhibitors progression in patients with PIK3CA-mutant metastatic breast cancer"
+  authors: "S. Loizidis, D. Michaelides, Y. Marcou, E. Kakouri, I. Konstantinou, et al."
+  venue: "Cancers 18(3), 468"
+  year: 2026
+  type: journal
+  doi: "10.3390/cancers18030468"
+
+- title: "Assessing concordance of genetic parameters between trophectoderm and inner cell mass in morphologically scored day-5 embryos via NGS"
+  authors: "N. Salameh, A. Theodosiou, L. Kousoulidou, I. Papaevripidou, P. Evangelidou, K. Michaelidou, D. Michaelides, et al."
+  venue: "Reproduction and Fertility 7(2)"
+  year: 2026
+  type: journal
+  doi: "10.1530/RAF-25-0157"
+
+
+- title: "A framework for classifying and visualising experimental designs when subjects are measured repeatedly"
+  authors: "D. Michaelides, S. T. Bate"
+  venue: "arXiv preprint arXiv:2607.23818"
+  year: 2026
+  type: preprint
+  arxiv: "2607.23818"
+
+- title: "A case-control likelihood ratio approach incorporating a dynamic parameter to model variant-specific penetrance profiles"
+  authors: "D. Michaelides, M. Zanti, J. Dennis, N. Boddicker, D. Goldgar, C. Fergus, E. Douglas, A. Spurdle"
+  venue: "In preparation"
+  year: 2026
+  type: working
+
+- title: "hassediagrams: an R package that generates the Hasse diagram of the layout structure and the restricted layout structure"
+  authors: "D. Michaelides, S. T. Bate, M. J. Chatfield"
+  venue: "arXiv:2507.05949 · revise and resubmit, The R Journal"
+  year: 2025
+  type: preprint
+  arxiv: "2507.05949"
+  cran: "hassediagrams"
+
+- title: "Ill-conditioning in empirical corporate finance"
+  authors: "M. Michaelides, D. Michaelides"
+  venue: "Working paper"
+  year: 2025
+  type: working
+
+- title: "fdesigns: Bayesian optimal designs of experiments for functional models in R"
+  authors: "D. Michaelides, A. M. Overstall, D. C. Woods"
+  venue: "arXiv preprint arXiv:2411.09225"
+  year: 2024
+  type: preprint
+  arxiv: "2411.09225"
+  cran: "fdesigns"
+
+- title: "Design of experiments for models involving profile factors"
+  authors: "D. Michaelides"
+  venue: "PhD thesis, University of Southampton"
+  year: 2023
+  type: thesis
+  pdf: "https://eprints.soton.ac.uk/id/eprint/474982"

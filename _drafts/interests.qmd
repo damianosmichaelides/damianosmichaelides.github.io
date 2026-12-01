@@ -1,0 +1,44 @@
+---
+title: "Interests"
+page-layout: full
+---
+
+::: {.interest-cards}
+
+::: {.icard}
+[<i class="bi bi-lightbulb"></i>]{.icard-icon}
+
+## Research
+
+I like problems that don't come with a ready-made answer.
+
+Much of my research is about two questions: how to collect data well, and how to draw reliable conclusions when the data are sparse, messy or expensive to get. My background is in design of experiments, where the aim is to learn as much as possible from as few runs as possible. More recently I've been working on Bayesian methods for spotting rare but important signals in very large datasets.
+
+When a method turns out to be useful, I like to turn it into software so that other people can actually use it.
+:::
+
+::: {.icard}
+[<i class="bi bi-graph-up"></i>]{.icard-icon}
+
+## Data analysis
+
+Give me a dataset and a question, and I'm happy.
+
+I've analysed everything from a handful of lab measurements to records on hundreds of thousands of people, in industry, healthcare and academic research. Whatever the size, I approach it the same way. First I find out where the data came from. Then I pick a model that fits the question, not the other way round, check it honestly, and explain the result in plain words.
+
+I also care that the analysis can be repeated, by me or by someone else, months later.
+:::
+
+::: {.icard}
+[<i class="bi bi-people"></i>]{.icard-icon}
+
+## Statistical consulting
+
+Some of my favourite projects started with someone saying "I'm not a statistician, but…".
+
+I've worked alongside chemists and engineers in the pharmaceutical industry, and with clinicians, biologists and researchers from many other fields. I'm most useful early on, before any data are collected, when a well-planned study can prevent a lot of wasted effort later.
+
+I can help you decide what to measure and how much, choose the right analysis, and make sense of the results. No question is too basic to ask.
+:::
+
+:::

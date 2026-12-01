@@ -1,0 +1,212 @@
+[
+  {
+    "objectID": "portfolio.html",
+    "href": "portfolio.html",
+    "title": "Portfolio",
+    "section": "",
+    "text": "Statistical methods for optimal design of experiments (DoE) for models involving scalar and/or dynamic variables.\n\nStatistical modelling for rare genetic variant interpretation from large or sparse data.\nHasse diagrams for visualising the structure of complex experimental designs.\n\n\n\n\n\n\n\nI have a passion for statistical modelling and interpretation of data from industry and academia. From small experiments to big data, from clean to messy datasets, the appropriate data analysis approach will provide useful insights for every question of interest.\n\n\n\n\n\n\nSupport for researchers and organisations at every stage of a project, from designing and planning a study, to choosing the right statistical method for analysis, and to communicating the results to technical and non-technical audience."
+  },
+  {
+    "objectID": "portfolio.html#research",
+    "href": "portfolio.html#research",
+    "title": "Portfolio",
+    "section": "",
+    "text": "Statistical methods for optimal design of experiments (DoE) for models involving scalar and/or dynamic variables.\n\nStatistical modelling for rare genetic variant interpretation from large or sparse data.\nHasse diagrams for visualising the structure of complex experimental designs."
+  },
+  {
+    "objectID": "portfolio.html#data-analysis",
+    "href": "portfolio.html#data-analysis",
+    "title": "Portfolio",
+    "section": "",
+    "text": "I have a passion for statistical modelling and interpretation of data from industry and academia. From small experiments to big data, from clean to messy datasets, the appropriate data analysis approach will provide useful insights for every question of interest."
+  },
+  {
+    "objectID": "portfolio.html#statistical-consulting",
+    "href": "portfolio.html#statistical-consulting",
+    "title": "Portfolio",
+    "section": "",
+    "text": "Support for researchers and organisations at every stage of a project, from designing and planning a study, to choosing the right statistical method for analysis, and to communicating the results to technical and non-technical audience."
+  },
+  {
+    "objectID": "portfolio.html#projects-coming-soon",
+    "href": "portfolio.html#projects-coming-soon",
+    "title": "Portfolio",
+    "section": "Projects coming soon",
+    "text": "Projects coming soon\nI’m putting together short write-ups of some of the projects I’ve worked on. Please check back soon, or get in touch if you’d like to hear about something in the meantime."
+  },
+  {
+    "objectID": "software.html",
+    "href": "software.html",
+    "title": "Software",
+    "section": "",
+    "text": "R\n  \n\n  \n    \n    RStudio\n  \n\n  \n    \n    C++ for R (Rcpp)\n  \n\n  \n    \n    VS Code\n  \n\n  \n    SAS\n    SAS\n  \n\n  \n    \n    Design-Expert\n  \n\n\n\n\n\n  \n    \n    SQL\n  \n\n  \n    \n    Shiny\n  \n\n  \n    \n    Quarto\n  \n\n  \n    \n    LaTeX\n  \n\n  \n    \n    Overleaf\n  \n\n  \n    \n    Microsoft Office\n  \n\n\n\nNo matching items\n\n\nNew software is never a barrier. The world is evolving fast, and so am I."
+  },
+  {
+    "objectID": "software.html#i-am-confident-working-with",
+    "href": "software.html#i-am-confident-working-with",
+    "title": "Software",
+    "section": "",
+    "text": "R\n  \n\n  \n    \n    RStudio\n  \n\n  \n    \n    C++ for R (Rcpp)\n  \n\n  \n    \n    VS Code\n  \n\n  \n    SAS\n    SAS\n  \n\n  \n    \n    Design-Expert\n  \n\n\n\n\n\n  \n    \n    SQL\n  \n\n  \n    \n    Shiny\n  \n\n  \n    \n    Quarto\n  \n\n  \n    \n    LaTeX\n  \n\n  \n    \n    Overleaf\n  \n\n  \n    \n    Microsoft Office\n  \n\n\n\nNo matching items\n\n\nNew software is never a barrier. The world is evolving fast, and so am I."
+  },
+  {
+    "objectID": "software.html#my-r-packages",
+    "href": "software.html#my-r-packages",
+    "title": "Software",
+    "section": "My R packages",
+    "text": "My R packages\n\n\n\n  \n    \n      hassediagrams\n      · Hasse diagrams of experimental structures\n      \n        CRAN\n        paper\n        \n        \n      \n    \n    Generates the Hasse diagram of the layout structure and restricted layout structure of an experiment, directly from the design, to help choose the correct analysis. (author and maintainer)\n  \n\n  \n    \n      fdesigns\n      · Optimal designs for experiments with time-varying factors\n      \n        CRAN\n        paper\n        \n        \n      \n    \n    Finds optimal and Bayesian optimal designs for functional linear and generalised linear models, where a factor changes over time within each run. Written in R with C++ (Rcpp) for computational efficiency. (author and maintainer)\n  \n\n  \n    \n      acebayes\n      · Bayesian optimal design via approximate coordinate exchange\n      \n        CRAN\n        \n        \n        \n      \n    \n    Finds Bayesian optimal designs for a wide range of models using the approximate coordinate exchange algorithm. (author)\n  \n\n  \n    \n      ccLRforR\n      · Case-control analysis for rare variant interpretation\n      \n        CRAN\n        \n        \n        \n      \n    \n    Implements case-control likelihood-ratio (ccLR) approaches and logistic regression for interpreting rare variants in breast, ovarian and other cancer susceptibility genes. (author and maintainer)\n  \n\n  \n    \n      ccLR Shiny app\n      · Web app implementing ccLR and grid-search ccLR\n      \n        \n        \n        \n        launch app\n      \n    \n    An interactive app built on ccLRforR for non-technical audience, such as clinicians and geneticists. (developer)\n  \n\n\nNo matching items"
+  },
+  {
+    "objectID": "software.html#my-shiny-app",
+    "href": "software.html#my-shiny-app",
+    "title": "Software",
+    "section": "My Shiny app",
+    "text": "My Shiny app\n\n\n\n  \n    \n      ccLR Shiny app\n      · Web app implementing ccLR and grid-search ccLR\n      \n        \n        \n        \n        launch app\n      \n    \n    An interactive app built on ccLRforR for non-technical audience, such as clinicians and geneticists. (developer)\n  \n\n\nNo matching items"
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "I’m always open to new collaborations, tricky datasets, and interest statistical questions.\nWhether it’s a research idea, a consulting project, a grant proposal or just a chat about statistics over a cup of coffee, get in touch!\n\n\n\nPersonal damianosmichaelides@gmail.comdmstats@outlook.com\nThe Cyprus Institute of Neurology and Genetics damianosm@cing.ac.cy\nUniversity of Cyprus michaelides.damianos@ucy.ac.cy\nUniversity of Southampton dm3g15@soton.ac.uk\nLinkedIn linkedin.com/damianosmichaelides\nGoogle Scholar Damianos Michaelides\nORCID 0009-0009-5463-8433"
+  },
+  {
+    "objectID": "teaching.html",
+    "href": "teaching.html",
+    "title": "Teaching",
+    "section": "",
+    "text": "“When one teaches, two learn.”"
+  },
+  {
+    "objectID": "teaching.html#lecturer",
+    "href": "teaching.html#lecturer",
+    "title": "Teaching",
+    "section": "Lecturer",
+    "text": "Lecturer\n\n\nDSC530 Probability and Statistics for Data Science\nUniversity of Cyprus, Department of Mathematics and Statistics\nMAS860 Introduction to Medical Statistics\nUniversity of Cyprus, Department of Mathematics and Statistics\nMAS061 Statistical Analysis I\nUniversity of Cyprus, Department of Mathematics and Statistics\nMAS001 Mathematics I\nUniversity of Cyprus, Department of Mathematics and Statistics"
+  },
+  {
+    "objectID": "teaching.html#teaching-assistant",
+    "href": "teaching.html#teaching-assistant",
+    "title": "Teaching",
+    "section": "Teaching assistant",
+    "text": "Teaching assistant\n\n\nMATH1024 Introduction to Probability and Statistics\nUniversity of Southampton, School of Mathematical Sciences\nMATH2010 Statistical Modelling I\nUniversity of Southampton, School of Mathematical Sciences\nMATH2011 Statistical Distribution Theory\nUniversity of Southampton, School of Mathematical Sciences\nMATH2040/6131 Financial Mathematics\nUniversity of Southampton, School of Mathematical Sciences\nMATH6152/6166 Statistical Computing\nUniversity of Southampton, School of Mathematical Sciences\nMATH6168 Machine Learning\nUniversity of Southampton, School of Mathematical Sciences"
+  },
+  {
+    "objectID": "teaching.html#training-courses",
+    "href": "teaching.html#training-courses",
+    "title": "Teaching",
+    "section": "Training courses",
+    "text": "Training courses\n\n\nUsing R for statistical modelling and data analysis\nCentre for Teaching and Learning, University of Cyprus\nIntroduction to Design of Experiments (DoE)\nGSK\nExperimental designs for Chemists\nGSK"
+  },
+  {
+    "objectID": "teaching.html#guest-lectures",
+    "href": "teaching.html#guest-lectures",
+    "title": "Teaching",
+    "section": "Guest lectures",
+    "text": "Guest lectures\n\n\nStatistics for Biologists\nPhD course, Aarhus University\nIntroduction to Biostatistics\nTransferable skills lecture, The Cyprus Institute of Neurology and Genetics\nVisualisations with R\nTransferable skills lecture, The Cyprus Institute of Neurology and Genetics"
+  },
+  {
+    "objectID": "talks.html",
+    "href": "talks.html",
+    "title": "Talks & Conferences",
+    "section": "",
+    "text": "Ordered from the most recent."
+  },
+  {
+    "objectID": "talks.html#invited-talks-and-seminars",
+    "href": "talks.html#invited-talks-and-seminars",
+    "title": "Talks & Conferences",
+    "section": "Invited talks and seminars",
+    "text": "Invited talks and seminars\n\n\n\n\n  \n    \n    ccLR grid search and its application to BRCA1 and BRCA2\n    ENIGMA Consortium Meeting · Budapest, Hungary · Jun 2026\n    \n    \n  \n\n  \n    \n    A Bayesian grid-search approach for flagging potentially atypical risk variants in cancer susceptibility genes (BCAC concepts #707 and #796)\n    Joint BCAC and CIMBA+ Meeting · Budapest, Hungary · Jun 2026\n    \n    \n  \n\n  \n    \n    Improving rare variant classification in breast cancer risk genes with large-scale case-control likelihood ratio modelling\n    University of Oxford · Oxford, UK · Dec 2025\n    \n    \n  \n\n  \n    \n    The lifecycle of an R package: from creation to CRAN maintenance\n    Royal Statistical Society, Business and Industrial Section · London, UK · Dec 2025\n    \n    \n  \n\n  \n    \n    Case-control likelihood ratios for PALB2, TP53, CHEK2 and ATM\n    ENIGMA and BCAC Meetings · Verona, Italy · Jun 2025\n    \n    \n  \n\n  \n    \n    Dynamic experiments in small-molecule development: an optimal design perspective\n    GSK Small Molecule Meeting · Stevenage, UK · Mar 2023\n    \n    \n  \n\n  \n    \n    Design of dynamic experiments in the biopharmaceutical industry\n    GSK Biopharma Meeting · Stevenage, UK · Jan 2023\n    \n    \n  \n\n  \n    \n    Optimal designs for experiments for scalar-on-function linear models\n    Design Study Group seminar, University of Southampton · Southampton, UK · Mar 2022\n    \n    \n  \n\n  \n    \n    Design of experiments with functional variables\n    Southampton Statistical Sciences Research Institute seminar · Southampton, UK · Feb 2021\n    \n    \n  \n\n  \n    \n    Design of experiments for functional variables\n    Design Study Group seminar, University of Southampton · Southampton, UK · Nov 2020\n    \n    \n  \n\n  \n    \n    A review of Bayesian design of experiments\n    Design Study Group seminar, University of Southampton · Southampton, UK · Jul 2019\n    \n    \n  \n\n  \n    \n    Optimal Bayesian design of experiments\n    Five-minute contributed talk seminar, University of Southampton · Southampton, UK · May 2019\n    \n    \n  \n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "talks.html#contributed-talks",
+    "href": "talks.html#contributed-talks",
+    "title": "Talks & Conferences",
+    "section": "Contributed talks",
+    "text": "Contributed talks\n\n\n\n\n  \n    \n    Flagging potentially atypical risk variants in cancer susceptibility genes with a Bayesian grid-search approach\n    Young Statisticians Meeting · Cambridge, UK · Jul 2026\n    \n    \n  \n\n  \n    \n    A Bayesian grid-search approach for flagging potentially atypical variants in cancer susceptibility genes\n    38th Panhellenic and 4th International Statistics Conference · Thessaloniki, Greece · Apr 2026\n    \n    \n  \n\n  \n    \n    Large-scale case-control analyses using likelihood ratio modelling to improve rare variant classification in breast cancer risk genes\n    International Joint Conference CFE-CMStatistics · London, UK · Dec 2025\n    \n    \n  \n\n  \n    \n    Improving risk prediction through rare variant classification in breast cancer genes\n    10th International CSHG Conference · Nicosia, Cyprus · Oct 2025\n    \n    \n  \n\n  \n    \n    Optimal designs for experiments for scalar-on-function linear models applied to a biopharmaceutical study\n    Cyprus Statistical Society Conference · Larnaca, Cyprus · May 2025\n    \n    \n  \n\n  \n    \n    Optimal design of experiments for scalar-on-function linear models\n    Royal Statistical Society (RSS) International Conference · Aberdeen, UK · Sep 2022\n    \n    \n  \n\n  \n    \n    Optimal designs for scalar-on-function linear models\n    SIAM Conference on Uncertainty Quantification · Atlanta, GA, USA · Apr 2022\n    \n    \n  \n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "talks.html#posters",
+    "href": "talks.html#posters",
+    "title": "Talks & Conferences",
+    "section": "Posters",
+    "text": "Posters\n\n\n\n\n  \n    \n    Bayesian modelling of large-scale breast cancer case-control data identifies reduced-penetrance variants in BRCA1 and BRCA2\n    14th International Multithematic Bio-Medical Congress (IMBMC), European University Cyprus · Nicosia, Cyprus · Nov 2026\n    \n    \n  \n\n  \n    \n    Large-scale breast cancer case-control analyses using Bayesian modelling identified reduced penetrance variants in BRCA1 and BRCA2\n    American Society of Human Genetics (ASHG) Annual Meeting · Montreal, Canada · Oct 2026\n    \n    \n  \n\n  \n    \n    Large-scale case-control likelihood ratio modelling improves rare variant classification in breast cancer risk genes\n    13th International Multithematic Bio-Medical Congress (IMBMC), European University Cyprus · Nicosia, Cyprus · Nov 2025\n    \n    \n  \n\n  \n    \n    Large scale case-control analyses using likelihood ratio modelling improves rare variant classification in breast cancer risk genes\n    American Society of Human Genetics (ASHG) Annual Meeting · Boston, MA, USA · Oct 2025\n    \n    \n  \n\n  \n    \n    Large-scale case-control likelihood ratios to refine variant classification in breast cancer risk genes\n    European Society of Human Genetics (ESHG) Conference · Milan, Italy · May 2025\n    \n    \n  \n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "talks.html#organised-and-chaired-sessions",
+    "href": "talks.html#organised-and-chaired-sessions",
+    "title": "Talks & Conferences",
+    "section": "Organised and chaired sessions",
+    "text": "Organised and chaired sessions\n\n\n\n\n  \n    \n    Statistical research in design of experiments\n    International Joint Conference CFE-CMStatistics · London, UK · Dec 2025\n    \n    \n  \n\n  \n    \n    Large data analysis in cancer genomics and statistics for cancer\n    International Joint Conference CFE-CMStatistics (co-organised with Farouk Nathoo) · London, UK · Dec 2025\n    \n    \n  \n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "talks.html#conferences-attended-only",
+    "href": "talks.html#conferences-attended-only",
+    "title": "Talks & Conferences",
+    "section": "Conferences attended only",
+    "text": "Conferences attended only\n\n\n\n\n  \n    \n    2nd Cyprus Oncology Conference\n    Nicosia, Cyprus · Feb 2026\n    \n    \n  \n\n  \n    \n    1st Oncology Conference\n    Nicosia, Cyprus · Feb 2025\n    \n    \n  \n\n  \n    \n    SIAM Conference on Uncertainty Quantification\n    Trieste, Italy · Feb 2024\n    \n    \n  \n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "The most up-to-date list is on Google Scholar."
+  },
+  {
+    "objectID": "publications.html#peer-reviewed-articles",
+    "href": "publications.html#peer-reviewed-articles",
+    "title": "Publications",
+    "section": "Peer-reviewed articles",
+    "text": "Peer-reviewed articles\n\n\n\n\n  \n    Optimal design of dynamic experiments for scalar-on-function linear models with application to a biopharmaceutical study\n    Michaelides, D., Adamou, M., Woods, D. C. and Overstall, A. M. (2026). Biometrics 82(1), ujaf169.\n      [DOI]\n      \n      \n      \n      \n    \n  \n\n  \n    Comparison between alpelisib plus endocrine therapy and everolimus plus endocrine therapy after CDK4/6 inhibitors progression in patients with PIK3CA-mutant metastatic breast cancer\n    Loizidis, S., Michaelides, D., Marcou, Y., Kakouri, E., Konstantinou, I. et al. (2026). Cancers 18(3), 468.\n      [DOI]\n      \n      \n      \n      \n    \n  \n\n  \n    Assessing concordance of genetic parameters between trophectoderm and inner cell mass in morphologically scored day-5 embryos via NGS\n    Salameh, N., Theodosiou, A., Kousoulidou, L., Papaevripidou, I., Evangelidou, P., Michaelidou, K., Michaelides, D. et al. (2026). Reproduction and Fertility 7(2).\n      [DOI]\n      \n      \n      \n      \n    \n  \n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "publications.html#preprints",
+    "href": "publications.html#preprints",
+    "title": "Publications",
+    "section": "Preprints",
+    "text": "Preprints\n\n\n\n\n  \n    A framework for classifying and visualising experimental designs when subjects are measured repeatedly\n    Michaelides, D. and Bate, S. T. (2026). arXiv preprint arXiv:2607.23818.\n      \n      [arXiv]\n      \n      \n      \n    \n  \n\n  \n    hassediagrams: an R package that generates the Hasse diagram of the layout structure and the restricted layout structure\n    Michaelides, D., Bate, S. T. and Chatfield, M. J. (2025). arXiv:2507.05949 · revise and resubmit, The R Journal.\n      \n      [arXiv]\n      [CRAN]\n      \n      \n    \n  \n\n  \n    fdesigns: Bayesian optimal designs of experiments for functional models in R\n    Michaelides, D., Overstall, A. M. and Woods, D. C. (2024). arXiv preprint arXiv:2411.09225.\n      \n      [arXiv]\n      [CRAN]\n      \n      \n    \n  \n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "publications.html#working-papers",
+    "href": "publications.html#working-papers",
+    "title": "Publications",
+    "section": "Working papers",
+    "text": "Working papers\n\n\n\n\n  \n    A case-control likelihood ratio approach incorporating a dynamic parameter to model variant-specific penetrance profiles\n    Michaelides, D., Zanti, M., Dennis, J., Boddicker, N., Goldgar, D., Fergus, C., Douglas, E. and Spurdle, A. (2026). In preparation.\n      \n      \n      \n      \n      \n    \n  \n\n  \n    Ill-conditioning in empirical corporate finance\n    Michaelides, M. and Michaelides, D. (2025). Working paper.\n      \n      \n      \n      \n      \n    \n  \n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "publications.html#thesis",
+    "href": "publications.html#thesis",
+    "title": "Publications",
+    "section": "Thesis",
+    "text": "Thesis\n\n\n\n\n  \n    Design of experiments for models involving profile factors\n    Michaelides, D. (2023). PhD thesis, University of Southampton.\n      \n      \n      \n      [pdf]\n      \n    \n  \n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "Work experience, education, and funding More details in the short CV (pdf) and the full CV (pdf)."
+  },
+  {
+    "objectID": "cv.html#experience",
+    "href": "cv.html#experience",
+    "title": "Curriculum Vitae",
+    "section": "Experience",
+    "text": "Experience\n\n\n\nThe Cyprus Institute of Neurology and Genetics\n\nDepartment of Biostatistics · Nicosia, Cyprus\n\n\nAssociate Scientist\nNov 2026 – Present\n\n\nMarie Curie Postdoctoral Fellow\nNov 2024 – Oct 2026\n\n\n\n\n\n\n\nLecturer in Statistics\nUniversity of Cyprus · Part-time\nSep 2025 – Present\nDepartment of Mathematics and Statistics · Nicosia, Cyprus\n\n\n\n\n\nPrincipal Statistician\nGSK · Full-time\nOct 2022 – Oct 2024\nPre-clinical CMC, Research and Development · London, UK"
+  },
+  {
+    "objectID": "cv.html#education",
+    "href": "cv.html#education",
+    "title": "Curriculum Vitae",
+    "section": "Education",
+    "text": "Education\n\n\n\nUniversity of Southampton\nSouthampton, UK\n\n\nPhD in Statistics\n2019 – 2023\n\nThesis: Design of experiments for models involving profile factors.\nViva passed December 2022 with minor corrections.\n\n\n\nIntegrated year of a PhD in Statistics\n2018 – 2019\n\nMSc Statistics taught modules.\nDistinction.\n\n\n\nBSc Mathematics, Operational Research, Statistics and Economics (MORSE)\n2015 – 2018\n\nFirst Class Honours.\nQuenouille Prize for the best performance in Statistics."
+  },
+  {
+    "objectID": "cv.html#funding",
+    "href": "cv.html#funding",
+    "title": "Curriculum Vitae",
+    "section": "Funding",
+    "text": "Funding\n\n\nMarie Curie Postdoctoral Fellowship (BcRAVE), €128,800\nResearch and Innovation Foundation of Cyprus, co-funded by the European Commission · 2024\nResearch grant, £5,500\nA.G. Leventis Foundation · 2022"
+  }
+]

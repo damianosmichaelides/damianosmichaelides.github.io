@@ -1,0 +1,21 @@
+---
+title: "Which rare variants raise breast cancer risk?"
+subtitle: "CING, 2024–now"
+---
+
+Genetic testing for hereditary breast cancer often finds a *variant of uncertain significance*: a change in a gene like BRCA2 that might raise cancer risk, or might be harmless. For the patient this is a frustrating result. It doesn't say whether to consider extra screening or preventive surgery. Most of these variants are individually very rare, which is what makes them hard.
+
+## What I work on
+
+The main tool is the case-control likelihood ratio (ccLR). We compare how often a variant turns up in women with breast cancer and in women without it, and express the evidence as a likelihood ratio. That ratio feeds into the framework used internationally to classify variants. The data come from consortia (BCAC, CIMBA, ENIGMA) and cover more than 500,000 people, so a fair amount of the work is harmonising data and making sure the model behaves with very sparse counts.
+
+Two extensions have taken up most of my time:
+
+- **Variants that raise risk, but not by much.** The standard model assumes a variant is either "like a typical pathogenic variant" or neutral. Some sit in between. I added a parameter for variant-specific penetrance, fitted by a grid search, so these reduced-penetrance variants can be identified rather than forced into one box. A paper on this is in preparation.
+- **Flagging atypical variants.** This was the focus of my postdoctoral fellowship, BcRAVE: a Bayesian approach that flags variants whose pattern doesn't fit the usual categories.
+
+We've applied these to BRCA1, BRCA2, PALB2 and CHEK2, including recalibrating how much weight the case-control evidence should carry for CHEK2.
+
+## Software
+
+The methods are in the R package [ccLRforR](https://cran.r-project.org/package=ccLRforR). There's also a Shiny app, so geneticists can run the analysis without writing code. <!-- TODO: link to the app, and add a screenshot or a plot here -->

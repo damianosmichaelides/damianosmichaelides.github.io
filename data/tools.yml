@@ -1,0 +1,44 @@
+# Software I use. `row` sets which line it appears on.
+# icon: a file in images/logos/ OR a Simple Icons link (https://cdn.simpleicons.org/NAME/COLOUR)
+# No logo? use  abbr: "XY"  and  colour: "#hex"  instead of icon.
+
+# Line 1
+- name: R
+  row: 1
+  icon: https://cdn.simpleicons.org/r/276DC3
+- name: RStudio
+  row: 1
+  icon: https://cdn.simpleicons.org/rstudioide/75AADB
+- name: C++ for R (Rcpp)
+  row: 1
+  icon: images/logos/Rcpp.png
+- name: VS Code
+  row: 1
+  icon: images/logos/VScode.png
+- name: SAS
+  row: 1
+  abbr: "SAS"
+  colour: "#0766D1"
+- name: Design-Expert
+  row: 1
+  icon: images/logos/DX.png
+
+# Line 2
+- name: SQL
+  row: 2
+  icon: images/logos/SQL.jpg
+- name: Shiny
+  row: 2
+  icon: images/logos/shiny.jpeg
+- name: Quarto
+  row: 2
+  icon: https://cdn.simpleicons.org/quarto/39729E
+- name: LaTeX
+  row: 2
+  icon: images/logos/latex.png
+- name: Overleaf
+  row: 2
+  icon: https://cdn.simpleicons.org/overleaf/47A141
+- name: Microsoft Office
+  row: 2
+  icon: images/logos/microsoftoffice.jpg

@@ -1,0 +1,85 @@
+---
+title: "Experience"
+---
+
+A short version. The full CV is [here (pdf)](files/Damianos_Michaelides_CV.pdf){target="_blank"}.
+
+## Work
+
+::: {.cv-entry}
+[Nov 2026 –]{.when}
+
+::: {.what}
+**Associate Scientist**, Department of Biostatistics<br>
+[The Cyprus Institute of Neurology and Genetics, Nicosia]{.org}
+
+- Statistical methods for variant classification with ENIGMA, BCAC and CIMBA; lead of ENIGMA's analytical working group.
+- Statistical support for other departments at CING.
+:::
+:::
+
+::: {.cv-entry}
+[Nov 2024 – Oct 2026]{.when}
+
+::: {.what}
+**Postdoctoral Research Fellow**, Department of Biostatistics<br>
+[The Cyprus Institute of Neurology and Genetics, Nicosia]{.org}
+
+- BcRAVE fellowship (€128,800; Research & Innovation Foundation of Cyprus, co-funded by the European Commission) on classifying breast cancer variants of uncertain significance.
+- Likelihood-based and Bayesian models fitted to case-control data on 500,000+ people.
+- Released ccLRforR on CRAN and the ccLR Shiny app.
+:::
+:::
+
+::: {.cv-entry}
+[Nov 2024 –]{.when}
+
+::: {.what}
+**Lecturer in Statistics** (part-time)<br>
+[Department of Mathematics and Statistics, University of Cyprus]{.org}
+
+- Statistics, mathematics and data science courses at BSc and MSc level.
+:::
+:::
+
+::: {.cv-entry}
+[Oct 2022 – Oct 2024]{.when}
+
+::: {.what}
+**Principal Statistician**, Preclinical CMC, R&D<br>
+[GlaxoSmithKline, London]{.org}
+
+- Experimental design, regression and mixed-effects modelling for process and analytical development teams.
+- Validated R tools for regulated environments.
+- Statistics training for 200+ scientists and engineers.
+- One analysis saved around $215,000. Seven GSK Bronze Awards.
+:::
+:::
+
+## Education
+
+::: {.cv-entry}
+[2018 – 2022]{.when}
+
+::: {.what}
+**PhD in Statistics**, University of Southampton<br>
+[*Design of experiments for models involving profile factors*. Supervisor: Dave Woods. EPSRC-funded. First-year MSc modules with Distinction.]{.org}
+:::
+:::
+
+::: {.cv-entry}
+[2015 – 2018]{.when}
+
+::: {.what}
+**BSc Mathematics, Operational Research, Statistics and Economics**, University of Southampton<br>
+[First Class Honours. Quenouille Prize for best performance in Statistics.]{.org}
+:::
+:::
+
+## Other
+
+- **Founding member**, Young Statisticians Europe (2024 –)
+- **Secretary**, Business & Industrial Section, Royal Statistical Society (2023 – 2025)
+- **Funding:** Horizon Europe postdoctoral fellowship (2024); A.G. Leventis Foundation grant (2022)
+- **Tools:** R (packages, Shiny, Rcpp), SAS, SQL, LaTeX, Design-Expert
+- **Languages:** Greek, English

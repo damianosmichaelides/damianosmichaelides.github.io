@@ -1,0 +1,14 @@
+---
+title: "Projects"
+---
+
+::: {.soon}
+## Projects coming soon
+
+I'm putting together short write-ups of some of the projects I've worked on. Please check back soon, or [get in touch](contact.qmd) if you'd like to hear about something in the meantime.
+:::
+
+<!--
+To add a project later: copy one of the drafts from the _drafts/ folder into a new
+"projects/" folder, and replace the text above with links to them.
+-->

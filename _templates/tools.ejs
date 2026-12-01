@@ -1,0 +1,16 @@
+```{=html}
+<%
+  const rows = {};
+  for (const t of items) { const r = t.row || 1; (rows[r] = rows[r] || []).push(t); }
+  for (const r of Object.keys(rows).sort((a,b) => a - b)) {
+%>
+<div class="tools-row">
+<% for (const t of rows[r]) { %>
+  <div class="tool">
+    <% if (t.icon) { %><img src="<%= t.icon %>" alt="" aria-hidden="true"><% } else { %><div class="tool-abbr" style="background:<%= t.colour %>"><%= t.abbr %></div><% } %>
+    <span><%= t.name %></span>
+  </div>
+<% } %>
+</div>
+<% } %>
+```

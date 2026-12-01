@@ -1,0 +1,21 @@
+---
+title: "Statistics in pharmaceutical development"
+subtitle: "Principal Statistician, GSK, London, 2022–2024"
+---
+
+At GSK I worked in Preclinical CMC (chemistry, manufacturing and controls). That's the part of R&D that works out how a medicine is actually made, and made consistently. The scientists I worked with were chemists, formulation scientists, analytical scientists and process engineers. Most had little formal training in statistics, so a big part of the job was being involved early, while experiments were still being planned.
+
+## What the work looked like
+
+Most projects started with a team wanting to understand or optimise a process with as few experimental runs as possible, because each run costs time and material. I'd help choose a design (fractional factorials, response surface designs, sometimes something custom), then analyse the results with regression or mixed-effects models and explain what they did and didn't show.
+
+Some of the work needed to stand up in a regulated environment, so I also wrote and validated R tools that teams could re-run on new data.
+
+I also ran statistics training, for more than 200 scientists and engineers over the two years.
+
+## One example
+
+<!-- TODO: write 3–4 sentences, non-confidential: what the team wanted to do, what the analysis showed, and what was decided. -->
+One analysis led to a decision that saved about $215,000. *(Details to follow.)*
+
+I received seven GSK Bronze Awards during my time there.

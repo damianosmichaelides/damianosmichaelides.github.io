@@ -1,0 +1,176 @@
+# One block per event. kind: Invited | Abstract | Poster | Chair | Attended
+# Optional: note (shown as a small tag, e.g. "guest lecture")
+# Optional: slides / poster (a file in files/ or a URL).
+
+# ---------- 2026 ----------
+- title: "Large-scale breast cancer case-control analyses using Bayesian modelling identified reduced penetrance variants in BRCA1 and BRCA2"
+  event: "American Society of Human Genetics (ASHG) Annual Meeting"
+  location: "Montreal, Canada"
+  date: 2026-10-15
+  kind: Poster
+
+- title: "Flagging potentially atypical risk variants in cancer susceptibility genes with a Bayesian grid-search approach"
+  event: "Young Statisticians Meeting"
+  location: "Cambridge, UK"
+  date: 2026-07-01
+  kind: Abstract
+
+- title: "ccLR grid search and its application to BRCA1 and BRCA2"
+  event: "ENIGMA Consortium Meeting"
+  location: "Budapest, Hungary"
+  date: 2026-06-02
+  kind: Invited
+
+- title: "A Bayesian grid-search approach for flagging potentially atypical risk variants in cancer susceptibility genes (BCAC concepts #707 and #796)"
+  event: "Joint BCAC and CIMBA+ Meeting"
+  location: "Budapest, Hungary"
+  date: 2026-06-01
+  kind: Invited
+
+- title: "A Bayesian grid-search approach for flagging potentially atypical variants in cancer susceptibility genes"
+  event: "38th Panhellenic and 4th International Statistics Conference"
+  location: "Thessaloniki, Greece"
+  date: 2026-04-17
+  kind: Abstract
+
+# ---------- 2025 ----------
+- title: "Large-scale case-control analyses using likelihood ratio modelling to improve rare variant classification in breast cancer risk genes"
+  event: "International Joint Conference CFE-CMStatistics"
+  location: "London, UK"
+  date: 2025-12-15
+  kind: Abstract
+
+- title: "Statistical research in design of experiments"
+  event: "International Joint Conference CFE-CMStatistics"
+  location: "London, UK"
+  date: 2025-12-14
+  kind: Chair
+
+- title: "Large data analysis in cancer genomics and statistics for cancer"
+  event: "International Joint Conference CFE-CMStatistics (co-organised with Farouk Nathoo)"
+  location: "London, UK"
+  date: 2025-12-14
+  kind: Chair
+
+- title: "Improving rare variant classification in breast cancer risk genes with large-scale case-control likelihood ratio modelling"
+  event: "University of Oxford"
+  location: "Oxford, UK"
+  date: 2025-12-12
+  kind: Invited
+
+- title: "The lifecycle of an R package: from creation to CRAN maintenance"
+  event: "Royal Statistical Society, Business and Industrial Section"
+  location: "London, UK"
+  date: 2025-12-01
+  kind: Invited
+
+- title: "Improving risk prediction through rare variant classification in breast cancer genes"
+  event: "10th International CSHG Conference"
+  location: "Nicosia, Cyprus"
+  date: 2025-10-31
+  kind: Abstract
+
+- title: "Large scale case-control analyses using likelihood ratio modelling improves rare variant classification in breast cancer risk genes"
+  event: "American Society of Human Genetics (ASHG) Annual Meeting"
+  location: "Boston, MA, USA"
+  date: 2025-10-18
+  kind: Poster
+
+- title: "Case-control likelihood ratios for PALB2, TP53, CHEK2 and ATM"
+  event: "ENIGMA and BCAC Meetings"
+  location: "Verona, Italy"
+  date: 2025-06-16
+  kind: Invited
+
+- title: "Optimal designs for experiments for scalar-on-function linear models applied to a biopharmaceutical study"
+  event: "Cyprus Statistical Society Conference"
+  location: "Larnaca, Cyprus"
+  date: 2025-05-29
+  kind: Abstract
+
+- title: "Large-scale case-control likelihood ratios to refine variant classification in breast cancer risk genes"
+  event: "European Society of Human Genetics (ESHG) Conference"
+  location: "Milan, Italy"
+  date: 2025-05-26
+  kind: Poster
+
+- title: "Dynamic experiments in small-molecule development: an optimal design perspective"
+  event: "GSK Small Molecule Meeting"
+  location: "Stevenage, UK"
+  date: 2023-03-22
+  kind: Invited
+
+- title: "Design of dynamic experiments in the biopharmaceutical industry"
+  event: "GSK Biopharma Meeting"
+  location: "Stevenage, UK"
+  date: 2023-01-17
+  kind: Invited
+
+- title: "Optimal design of experiments for scalar-on-function linear models"
+  event: "Royal Statistical Society (RSS) International Conference"
+  location: "Aberdeen, UK"
+  date: 2022-09-13
+  kind: Abstract
+
+- title: "Optimal designs for scalar-on-function linear models"
+  event: "SIAM Conference on Uncertainty Quantification"
+  location: "Atlanta, GA, USA"
+  date: 2022-04-12
+  kind: Abstract
+
+- title: "Optimal designs for experiments for scalar-on-function linear models"
+  event: "Design Study Group seminar, University of Southampton"
+  location: "Southampton, UK"
+  date: 2022-03-31
+  kind: Invited
+
+- title: "Design of experiments with functional variables"
+  event: "Southampton Statistical Sciences Research Institute seminar"
+  location: "Southampton, UK"
+  date: 2021-02-18
+  kind: Invited
+
+- title: "Design of experiments for functional variables"
+  event: "Design Study Group seminar, University of Southampton"
+  location: "Southampton, UK"
+  date: 2020-11-23
+  kind: Invited
+
+- title: "A review of Bayesian design of experiments"
+  event: "Design Study Group seminar, University of Southampton"
+  location: "Southampton, UK"
+  date: 2019-07-05
+  kind: Invited
+
+- title: "Optimal Bayesian design of experiments"
+  event: "Five-minute contributed talk seminar, University of Southampton"
+  location: "Southampton, UK"
+  date: 2019-05-22
+  kind: Invited
+
+- title: "Bayesian modelling of large-scale breast cancer case-control data identifies reduced-penetrance variants in BRCA1 and BRCA2"
+  event: "14th International Multithematic Bio-Medical Congress (IMBMC), European University Cyprus"
+  location: "Nicosia, Cyprus"
+  date: 2026-11-19
+  kind: Poster
+
+- title: "Large-scale case-control likelihood ratio modelling improves rare variant classification in breast cancer risk genes"
+  event: "13th International Multithematic Bio-Medical Congress (IMBMC), European University Cyprus"
+  location: "Nicosia, Cyprus"
+  date: 2025-11-06
+  kind: Poster
+
+- event: "2nd Cyprus Oncology Conference"
+  location: "Nicosia, Cyprus"
+  date: 2026-02-05
+  kind: Attended
+
+- event: "1st Oncology Conference"
+  location: "Nicosia, Cyprus"
+  date: 2025-02-06
+  kind: Attended
+
+- event: "SIAM Conference on Uncertainty Quantification"
+  location: "Trieste, Italy"
+  date: 2024-02-27
+  kind: Attended

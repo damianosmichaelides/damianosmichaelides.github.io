@@ -1,0 +1,41 @@
+---
+pagetitle: "Damianos Michaelides · Statistician"
+page-layout: custom
+section-divs: false
+---
+
+```{=html}
+<section class="welcome">
+  <div class="welcome-inner">
+    <div class="welcome-text">
+      <div class="hello">Welcome, I am</div>
+      <h1>Damianos Michaelides</h1>
+      <div class="rule"></div>
+      <p class="quote">If statistical intelligence excites you, <br>you are in the right place.</p>
+      <a class="btn-about" href="#about">About me</a>
+    </div>
+    <img class="welcome-photo" src="images/profile.jpg" alt="Damianos Michaelides">
+  </div>
+  <div class="arrow">&#8964;</div>
+</section>
+
+<div class="about" id="about">
+
+<div class="photo" style="background-image:url('images/casualphoto.jpg'); background-position: center 30%"></div>
+
+  <div class="text">
+    <h2>About me</h2>
+    <p>I am a statistician with experience in research and real applications in industry and academia. Since November 2026, I am an Associate Scientist in the Department of Biostatistics at the Cyprus Institute of Neurology and Genetics, working on the analysis of big-data for rare variant interpretation. I first joined the department in November 2024 as a Marie-Curie postdoctoral fellow. Alongside this, I am a part-time Lecturer at the Department of Mathematics and Statistics of the University of Cyprus since September 2025. </p>
+    <p>Before that, I was a pre-clinical CMC Principal Statistician at GSK in London, supporting the design of experiments, statistical modelling, and data analysis to answer questions of interest in drug discovery. </p>
+    <p> I hold a PhD in Statistics with research focus the design of dynamic experiments, and a BSc MORSE, both from the University of Southampton. The most important lesson the PhD journey taught me is that every problem has a solution, even if it is not obvious at the start. </p>
+<p class="motto-intro">My motto is:</p>
+<p class="motto">“Be a problem solver, not a problem finder.”</p>
+    <p> If you have a research idea or data and a question, I look forward to our discussion.</p>
+        <p> In my personal time, a walk in the Cyprus mountains is what I enjoy the most. </p>
+    <div class="more">
+      <a href="interests.html">What I work on &rarr;</a>
+      <a href="contact.html">Get in touch &rarr;</a>
+    </div>
+  </div>
+</div>
+```

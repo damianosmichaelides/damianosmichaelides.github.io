@@ -1,0 +1,126 @@
+---
+title: "Curriculum Vitae"
+toc: true
+toc-title: "On this page"
+---
+
+::: {.intro}
+Work experience, education, and funding More details in the [short CV (pdf)](files/Damianos_Michaelides_CV_short.pdf){target="_blank"} and the [full CV (pdf)](files/Damianos_Michaelides_CV_full.pdf){target="_blank"}.
+:::
+
+## Experience
+
+::: {.xp}
+![](images/logos/cing.png){.xp-logo}
+
+::: {.xp-body}
+[The Cyprus Institute of Neurology and Genetics]{.xp-org}\
+[]{.xp-dur data-start="2024-11"}\
+[Department of Biostatistics · Nicosia, Cyprus]{.xp-loc}
+
+::: {.xp-roles}
+::: {.xp-role}
+[Associate Scientist]{.xp-title}\
+[Nov 2026 – Present]{.xp-dates data-start="2026-11"}
+
+:::
+
+::: {.xp-role}
+[Marie Curie Postdoctoral Fellow]{.xp-title}\
+[Nov 2024 – Oct 2026]{.xp-dates data-start="2024-11" data-end="2026-10"}
+
+:::
+:::
+:::
+:::
+
+::: {.xp}
+![](images/logos/ucy.png){.xp-logo}
+
+::: {.xp-body}
+[Lecturer in Statistics]{.xp-org}\
+[University of Cyprus · Part-time]{.xp-type}\
+[Sep 2025 – Present]{.xp-dates data-start="2025-09"}\
+[Department of Mathematics and Statistics · Nicosia, Cyprus]{.xp-loc}
+
+:::
+:::
+
+::: {.xp}
+![](images/logos/gsk.png){.xp-logo}
+
+::: {.xp-body}
+[Principal Statistician]{.xp-org}\
+[GSK · Full-time]{.xp-type}\
+[Oct 2022 – Oct 2024]{.xp-dates data-start="2022-10" data-end="2024-10"}\
+[Pre-clinical CMC, Research and Development · London, UK]{.xp-loc}
+
+:::
+:::
+
+## Education
+
+::: {.xp}
+![](images/logos/soton.png){.xp-logo}
+
+::: {.xp-body}
+[University of Southampton]{.xp-org}\
+[Southampton, UK]{.xp-loc}
+
+::: {.xp-roles}
+::: {.xp-role}
+[PhD in Statistics]{.xp-title}\
+[2019 – 2023]{.xp-type}
+
+- Thesis: *Design of experiments for models involving profile factors*.
+- Viva passed December 2022 with minor corrections. 
+:::
+
+::: {.xp-role}
+[Integrated year of a PhD in Statistics]{.xp-title}\
+[2018 – 2019]{.xp-type}
+
+- MSc Statistics taught modules.
+- Distinction.
+::: 
+
+::: {.xp-role}
+[BSc Mathematics, Operational Research, Statistics and Economics (MORSE)]{.xp-title}\
+[2015 – 2018]{.xp-type}
+
+- First Class Honours.
+- Quenouille Prize for the best performance in Statistics.
+:::
+:::
+:::
+:::
+
+## Funding
+
+::: {.teach}
+1. **Marie Curie Postdoctoral Fellowship (BcRAVE)**, €128,800\
+   [Research and Innovation Foundation of Cyprus, co-funded by the European Commission · 2024]{.where}
+2. **Research grant**, £5,500\
+   [A.G. Leventis Foundation · 2022]{.where}
+:::
+
+
+
+```{=html}
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const now = new Date();
+  const parse = s => { const [y, m] = s.split("-").map(Number); return [y, m]; };
+  const fmt = n => { const y = Math.floor(n / 12), m = n % 12; const out = [];
+    if (y) out.push(y + (y === 1 ? " yr" : " yrs")); if (m) out.push(m + (m === 1 ? " mo" : " mos"));
+    return out.join(" ") || "1 mo"; };
+  document.querySelectorAll("[data-start]").forEach(el => {
+    const [sy, sm] = parse(el.dataset.start);
+    const [ey, em] = el.dataset.end ? parse(el.dataset.end) : [now.getFullYear(), now.getMonth() + 1];
+    const months = (ey - sy) * 12 + (em - sm) + 1;
+    el.textContent = el.textContent.trim() ? el.textContent.trim() + " · " + fmt(months) : fmt(months);
+  });
+});
+</script>
+```
+

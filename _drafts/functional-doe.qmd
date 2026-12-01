@@ -1,0 +1,21 @@
+---
+title: "Designing experiments where factors change over time"
+subtitle: "PhD at Southampton (2018–2022) and after"
+---
+
+In a classical experiment you choose a value for each factor: temperature 80°C, pressure 2 bar. In many real processes, though, the factor *changes during the run*. A bioreactor's feed rate might ramp up, or a temperature might follow a profile over several hours. The design question then becomes "which curve?", not "which value?". That's an infinite-dimensional choice, and the usual design tools don't cover it.
+
+This was the subject of my PhD at Southampton, supervised by Dave Woods, and later work with Antony Overstall and Maria Adamou. <!-- TODO: link your thesis (University of Southampton eprints) -->
+
+## The idea
+
+Represent each time-varying factor with a basis expansion (B-splines, for example). That turns "choose a function" into "choose a set of coefficients", which you can then optimise against a design criterion. For linear models this can be done directly. For generalised linear models we used Bayesian design, averaging over prior uncertainty in the parameters, which is computationally heavy and needed some care to make fast.
+
+## Where it ended up
+
+- **Paper:** *Optimal design of dynamic experiments for scalar-on-function linear models with application to a biopharmaceutical study*, with Maria Adamou, Dave Woods and Antony Overstall. [Biometrics, 2026](https://doi.org/10.1093/biomtc/ujaf169).
+- **Software:** the [fdesigns](https://cran.r-project.org/package=fdesigns) package (R with C++ underneath), described in [this preprint](https://arxiv.org/abs/2411.09225).
+
+<!-- TODO: add a figure, e.g. an optimal profile from fdesigns: save it as images/fdesigns-profile.png and use
+![An optimal design for a single profile factor](../images/fdesigns-profile.png)
+-->

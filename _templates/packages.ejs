@@ -1,0 +1,19 @@
+```{=html}
+<div class="pkg-list">
+<% for (const p of items) { %>
+  <div class="pkg">
+    <div class="pkg-head">
+      <span class="pkg-name"><%= p.name %></span>
+      <span class="pkg-summary">· <%= p.summary %></span>
+      <span class="pkg-links">
+        <% if (p.cran) { %><a href="https://cran.r-project.org/package=<%= p.cran %>">CRAN</a><% } %>
+        <% if (p.paper) { %><a href="<%= p.paper %>">paper</a><% } %>
+        <% if (p.code) { %><a href="<%= p.code %>">code</a><% } %>
+        <% if (p.app) { %><a href="<%= p.app %>">launch app</a><% } %>
+      </span>
+    </div>
+    <div class="pkg-desc"><%= p.description %><% if (p.role) { %> <span class="pkg-role">(<%= p.role %>)</span><% } %></div>
+  </div>
+<% } %>
+</div>
+```

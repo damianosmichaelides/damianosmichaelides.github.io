@@ -1,0 +1,35 @@
+---
+title: "Projects"
+---
+
+Longer write-ups of the main things I've worked on.
+
+::: {.project}
+### [Which rare variants raise breast cancer risk?](variant-classification.qmd)
+Likelihood-ratio and Bayesian methods for classifying rare variants in BRCA1, BRCA2, PALB2 and CHEK2, with international consortia data.
+[2024–now · CING]{.years}
+:::
+
+::: {.project}
+### [Designing experiments where factors change over time](functional-doe.qmd)
+My PhD work and what came out of it: optimal designs for profile factors, a *Biometrics* paper and the fdesigns package.
+[2018–now · Southampton, GSK]{.years}
+:::
+
+::: {.project}
+### [Statistics in pharmaceutical development](pharma-consulting.qmd)
+Two years as a Principal Statistician at GSK: experimental design, mixed models and R tools for CMC teams.
+[2022–2024 · GSK]{.years}
+:::
+
+::: {.project}
+### [Drawing the structure of an experiment](experimental-structures.qmd)
+Hasse diagrams for complicated designs, the hassediagrams package and a framework for repeated-measures designs, with Simon Bate.
+[2023–now]{.years}
+:::
+
+::: {.project}
+### [Analyses for clinical and lab colleagues](clinical-collaborations.qmd)
+Statistics for oncology, IVF, neuroscience, cytogenetics and forensics groups.
+[2024–now · CING]{.years}
+:::

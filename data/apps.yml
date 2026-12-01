@@ -1,0 +1,8 @@
+# My apps. To add one, copy a block.
+
+
+- name: ccLR Shiny app
+  role: developer
+  summary: "Web app implementing ccLR and grid-search ccLR"
+  description: "An interactive app built on ccLRforR for non-technical audience, such as clinicians and geneticists."
+  app: "https://biostatunitcing.shinyapps.io/cclrgrid/"

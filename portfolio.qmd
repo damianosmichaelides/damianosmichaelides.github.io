@@ -1,0 +1,44 @@
+---
+title: "Portfolio"
+page-layout: full
+---
+
+::: {.interest-cards}
+
+::: {.icard}
+<!-- [<i class="bi bi-lightbulb"></i>]{.icard-icon} -->
+
+## Research
+
+1. Statistical methods for optimal design of experiments (DoE) for models involving scalar and/or dynamic variables.  
+2. Statistical modelling for rare genetic variant interpretation from large or sparse data. 
+3. Hasse diagrams for visualising the structure of complex experimental designs. 
+:::
+
+::: {.icard}
+<!-- [<i class="bi bi-graph-up"></i>]{.icard-icon} -->
+
+## Data analysis
+
+I have a passion for statistical modelling and interpretation of data from industry and academia. From small experiments to big data, from clean to messy datasets, the appropriate
+data analysis approach will provide useful insights for every question of interest.  
+:::
+
+::: {.icard}
+<!-- [<i class="bi bi-people"></i>]{.icard-icon} -->
+
+## Statistical consulting
+
+Support for researchers and organisations at every stage of a project, from designing and planning a study, to choosing the right statistical method for analysis, and to communicating the results to technical and non-technical audience.
+:::
+
+:::
+
+::: {.portfolio-projects}
+::: {.soon}
+## Projects coming soon
+
+I'm putting together short write-ups of some of the projects I've worked on. Please check back soon, or [get in touch](contact.qmd) if you'd like to hear about something in the meantime.
+:::
+:::
+

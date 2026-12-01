@@ -1,0 +1,23 @@
+```{=html}
+<% const its = items.slice().sort((a,b) => b.year - a.year);
+   const flip = n => { n = n.trim(); if (/^et al/.test(n)) return null; const w = n.split(/\s+/); const last = w.pop(); return { txt: w.length ? last + ", " + w.join(" ") : last, me: n === "D. Michaelides" }; }; %>
+<% if (!its.length) { %><p class="intro">Nothing listed here yet.</p><% } else { %>
+<ol class="talk-list pub-list">
+<% for (const p of its) {
+     const raw = String(p.authors).split(/,\s*/);
+     const etal = raw.some(n => /^et al/.test(n.trim()));
+     const names = raw.map(flip).filter(Boolean); %>
+  <li>
+    <div class="title"><%= p.title %></div>
+    <div class="cite"><% names.forEach((n, k) => { %><% if (k > 0) { %><%= (k === names.length - 1 && !etal) ? " and " : ", " %><% } %><% if (n.me) { %><strong><%= n.txt %></strong><% } else { %><%= n.txt %><% } %><% }) %><% if (etal) { %> et al.<% } %> (<%= p.year %>). <em><%= p.venue %></em>.
+      <% if (p.doi) { %><a href="https://doi.org/<%= p.doi %>">[DOI]</a><% } %>
+      <% if (p.arxiv) { %><a href="https://arxiv.org/abs/<%= p.arxiv %>">[arXiv]</a><% } %>
+      <% if (p.cran) { %><a href="https://cran.r-project.org/package=<%= p.cran %>">[CRAN]</a><% } %>
+      <% if (p.pdf) { %><a href="<%= p.pdf %>">[pdf]</a><% } %>
+      <% if (p.code) { %><a href="<%= p.code %>">[code]</a><% } %>
+    </div>
+  </li>
+<% } %>
+</ol>
+<% } %>
+```

@@ -1,0 +1,21 @@
+/*-- scss:defaults --*/
+$teal: #265b62;
+$teal-dark: #1c434a;
+$sand: #d9a066;
+$primary: $teal;
+$body-bg: #ffffff;
+$body-color: #2b2f31;
+$link-color: $teal;
+$navbar-bg: $teal-dark;
+$navbar-fg: #f3f1ec;
+$navbar-hl: $sand;
+$footer-bg: #ffffff;
+$font-family-sans-serif: "Inter", "Helvetica Neue", Arial, sans-serif;
+$headings-font-family: "Source Serif 4", Georgia, serif;
+$headings-font-weight: 600;
+$font-weight-base: 300;
+$font-size-root: 17px;
+$border-radius: 0;
+
+/*-- scss:rules --*/
+:root { --teal: #{$teal}; --teal-dark: #{$teal-dark}; --sand: #{$sand}; --muted: #6b7275; --rule: #e3e3e0; }

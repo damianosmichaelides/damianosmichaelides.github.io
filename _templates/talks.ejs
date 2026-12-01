@@ -1,0 +1,23 @@
+```{=html}
+<% const months = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+   const its = items.slice().sort((a,b) => new Date(b.date) - new Date(a.date)); %>
+<% if (!its.length) { %><p class="intro">Nothing listed here yet.</p><% } else { %>
+<ol class="talk-list">
+<% for (const t of its) { const d = new Date(t.date); %>
+  <li>
+    <% if (t.title) { %>
+    <div class="title"><%= t.title %><% if (t.note) { %> <span class="talk-tag"><%= t.note %></span><% } %></div>
+    <div class="authors"><%= t.event %> · <%= t.location %> · <%= months[d.getMonth()] %> <%= d.getFullYear() %></div>
+    <% } else { %>
+    <div class="title"><%= t.event %></div>
+    <div class="authors"><%= t.location %> · <%= months[d.getMonth()] %> <%= d.getFullYear() %></div>
+    <% } %>
+    <% if (t.slides || t.poster) { %><div class="links">
+      <% if (t.slides) { %><a href="<%= t.slides %>">[slides]</a><% } %>
+      <% if (t.poster) { %><a href="<%= t.poster %>">[poster]</a><% } %>
+    </div><% } %>
+  </li>
+<% } %>
+</ol>
+<% } %>
+```

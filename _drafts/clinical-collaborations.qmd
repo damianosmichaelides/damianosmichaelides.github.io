@@ -1,0 +1,11 @@
+---
+title: "Analyses for clinical and lab colleagues"
+subtitle: "CING, 2024–now"
+---
+
+Part of my job at CING is helping other groups with their statistics. They include oncology, neuroscience, cytogenetics, forensics and IVF clinicians. Usually someone arrives with a dataset and a question, and we work out together what the data can actually answer.
+
+Some of these have turned into papers:
+
+- **Breast cancer treatment after CDK4/6 inhibitors.** A comparison of alpelisib and everolimus (each with endocrine therapy) in patients with PIK3CA-mutant metastatic breast cancer. Loizidis et al., [*Cancers*, 2026](https://doi.org/10.3390/cancers18030468).
+- **Embryo genetics.** Whether genetic results from the trophectoderm agree with the inner cell mass in day-5 embryos sequenced with NGS. Salameh et al., *Reproduction and Fertility*, 2026.

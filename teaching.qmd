@@ -1,0 +1,65 @@
+---
+title: "Teaching"
+toc: true
+toc-title: "On this page"
+---
+
+::: {.teach-quote}
+*"When one teaches, two learn."*
+:::
+
+::: {.intro}
+I believe you only fully understand something when you have to teach it.
+:::
+
+## Lecturer
+
+::: {.teach}
+1. **DSC530 Probability and Statistics for Data Science**\
+   [University of Cyprus, Department of Mathematics and Statistics]{.where}
+2. **MAS860 Introduction to Medical Statistics**\
+   [University of Cyprus, Department of Mathematics and Statistics]{.where}
+3. **MAS061 Statistical Analysis I**\
+   [University of Cyprus, Department of Mathematics and Statistics]{.where}
+4. **MAS001 Mathematics I**\
+   [University of Cyprus, Department of Mathematics and Statistics]{.where}
+:::
+
+## Teaching assistant
+
+::: {.teach}
+1. **MATH1024 Introduction to Probability and Statistics**\
+   [University of Southampton, School of Mathematical Sciences]{.where}
+2. **MATH2010 Statistical Modelling I**\
+   [University of Southampton, School of Mathematical Sciences]{.where}
+3. **MATH2011 Statistical Distribution Theory**\
+   [University of Southampton, School of Mathematical Sciences]{.where}
+4. **MATH2040/6131 Financial Mathematics**\
+   [University of Southampton, School of Mathematical Sciences]{.where}
+5. **MATH6152/6166 Statistical Computing**\
+   [University of Southampton, School of Mathematical Sciences]{.where}
+6. **MATH6168 Machine Learning**\
+   [University of Southampton, School of Mathematical Sciences]{.where}
+:::
+
+## Training courses
+
+::: {.teach}
+1. **Using R for statistical modelling and data analysis**\
+   [Centre for Teaching and Learning, University of Cyprus]{.where}
+2. **Introduction to Design of Experiments (DoE)**\
+   [GSK]{.where}
+3. **Experimental designs for Chemists**\
+   [GSK]{.where}
+:::
+
+## Guest lectures
+
+::: {.teach}
+1. **Statistics for Biologists**\
+   [PhD course, Aarhus University]{.where}
+2. **Introduction to Biostatistics**\
+   [Transferable skills lecture, The Cyprus Institute of Neurology and Genetics]{.where}
+3. **Visualisations with R**\
+   [Transferable skills lecture, The Cyprus Institute of Neurology and Genetics]{.where}
+:::

@@ -1,0 +1,35 @@
+# My R packages. To add one, copy a block.
+# Optional links: cran (package name), paper (URL), code (URL).
+
+
+- name: hassediagrams
+  role: author and maintainer
+  summary: "Hasse diagrams of experimental structures"
+  description: "Generates the Hasse diagram of the layout structure and restricted layout structure of an experiment, directly from the design, to help choose the correct analysis."
+  cran: hassediagrams
+  paper: "https://arxiv.org/abs/2507.05949"
+
+- name: fdesigns
+  role: author and maintainer
+  summary: "Optimal designs for experiments with time-varying factors"
+  description: "Finds optimal and Bayesian optimal designs for functional linear and generalised linear models, where a factor changes over time within each run. Written in R with C++ (Rcpp) for computational efficiency."
+  cran: fdesigns
+  paper: "https://arxiv.org/abs/2411.09225"
+
+- name: acebayes
+  role: author
+  summary: "Bayesian optimal design via approximate coordinate exchange"
+  description: "Finds Bayesian optimal designs for a wide range of models using the approximate coordinate exchange algorithm."
+  cran: acebayes
+
+- name: ccLRforR
+  role: author and maintainer
+  summary: "Case-control analysis for rare variant interpretation"
+  description: "Implements case-control likelihood-ratio (ccLR) approaches and logistic regression for interpreting rare variants in breast, ovarian and other cancer susceptibility genes."
+  cran: ccLRforR
+
+- name: ccLR Shiny app
+  role: developer
+  summary: "Web app implementing ccLR and grid-search ccLR"
+  description: "An interactive app built on ccLRforR for non-technical audience, such as clinicians and geneticists."
+  app: "https://biostatunitcing.shinyapps.io/cclrgrid/"

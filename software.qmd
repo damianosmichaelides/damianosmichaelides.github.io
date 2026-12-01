@@ -1,0 +1,32 @@
+---
+title: "Software"
+listing:
+  - id: tools
+    contents: data/tools.yml
+    template: _templates/tools.ejs
+  - id: packages
+    contents: data/packages.yml
+    template: _templates/packages.ejs
+  - id: apps
+    contents: data/apps.yml
+    template: _templates/packages.ejs
+---
+
+## I am confident working with
+
+::: {#tools}
+:::
+
+::: {.intro}
+*New software is never a barrier. The world is evolving fast, and so am I.*
+:::
+
+## My R packages
+
+::: {#packages}
+:::
+
+## My Shiny app
+
+::: {#apps}
+:::
