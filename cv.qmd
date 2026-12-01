@@ -5,7 +5,7 @@ toc-title: "On this page"
 ---
 
 ::: {.intro}
-Work experience, education, and funding More details in the [short CV (pdf)](files/Damianos_Michaelides_CV_short.pdf){target="_blank"} and the [full CV (pdf)](files/Damianos_Michaelides_CV_full.pdf){target="_blank"}.
+Work experience, education, and funding. More details in the [short CV (pdf)](files/Damianos_Michaelides_CV_short.pdf){target="_blank"} and the [full CV (pdf)](files/Damianos_Michaelides_CV_full.pdf){target="_blank"}.
 :::
 
 ## Experience

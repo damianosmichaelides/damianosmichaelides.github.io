@@ -33,7 +33,7 @@ section-divs: false
     <p> If you have a research idea or data and a question, I look forward to our discussion.</p>
         <p> In my personal time, a walk in the Cyprus mountains is what I enjoy the most. </p>
     <div class="more">
-      <a href="interests.html">What I work on &rarr;</a>
+      <a href="portfolio.html">What I work on &rarr;</a>
       <a href="contact.html">Get in touch &rarr;</a>
     </div>
   </div>
